@@ -60,7 +60,7 @@ export async function updateSession(request: NextRequest) {
     }
 
     const role = profile.role;
-    const rolePaths = ["bwg", "collector", "farmer", "admin"];
+    const rolePaths = ["bwg", "collector", "farmer", "admin", "owner"];
     const dashboardSegment = pathname.split("/")[2]; // /dashboard/{role}/...
 
     // If accessing /dashboard directly, redirect to role dashboard

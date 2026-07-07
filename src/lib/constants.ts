@@ -37,6 +37,10 @@ export const ROLES: Record<UserRole, { label: string; description: string }> = {
     label: "Admin",
     description: "Platform administration",
   },
+  owner: {
+    label: "Owner",
+    description: "Vehicle fleet owner",
+  },
 };
 
 export interface NavItem {
